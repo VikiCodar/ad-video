@@ -5,6 +5,7 @@
  * All configuration options: https://remotion.dev/docs/config
  */
 
+
 import { Config } from "@remotion/cli/config";
 
 
@@ -14,4 +15,3 @@ Config.setOverwriteOutput(true);
 Config.setDefaultPremountInSeconds(2);
 
 Config.setDefaultEditor('vscode');
-
